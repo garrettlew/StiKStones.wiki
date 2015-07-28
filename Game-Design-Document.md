@@ -62,7 +62,8 @@
 * Refine
  * Sprites and Animations
 * Force Formula
-
+* Game Over Screen
+ * Tells Score and High Score
 ### Week 4 (8/3 - 8/7/2015) - finishing the polish
 * Refine Sprites and Animations
 * Different types of StiKs
