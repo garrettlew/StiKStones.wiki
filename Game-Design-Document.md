@@ -60,12 +60,13 @@
  * High Score Animation
 * Refine
  * Sprites and Animations
+  * Shimmering Ocean
+  * Clouds
 * Force Formula
 * Game Over Screen
  * Tells Score and High Score
 * Wind
 * Always Spawn 3 at a time
-* Shimmering Ocean
 
 ### Week 4 (8/3 - 8/7/2015) - finishing the polish
 * Refine Sprites and Animations
