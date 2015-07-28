@@ -64,7 +64,7 @@
 * Game Over Screen
  * Tells Score and High Score
 * Wind
-*Always Spawn 3 at a time
+* Always Spawn 3 at a time
 
 ### Week 4 (8/3 - 8/7/2015) - finishing the polish
 * Refine Sprites and Animations
