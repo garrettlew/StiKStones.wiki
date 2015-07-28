@@ -60,8 +60,8 @@
  * High Score Animation
 * Refine
  * Sprites and Animations
-   * Shimmering Ocean
-   * Clouds
+  * Shimmering Ocean
+  * Clouds
 * Force Formula
 * Game Over Screen
  * Tells Score and High Score
