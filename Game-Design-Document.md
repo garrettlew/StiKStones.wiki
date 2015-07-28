@@ -56,7 +56,6 @@
 
 ### Week 3 (7/27 - 7/31/2015)
 * Add loading screen
-* Problem where pencil stays still
 * High Score
  * High Score Animation
 * Refine
@@ -64,6 +63,8 @@
 * Force Formula
 * Game Over Screen
  * Tells Score and High Score
+* Wind
+*Always Spawn 3 at a time
 
 ### Week 4 (8/3 - 8/7/2015) - finishing the polish
 * Refine Sprites and Animations
