@@ -56,6 +56,7 @@
 
 ### Week 3 (7/27 - 7/31/2015)
 * Add loading screen
+* Add Ending Screen
 * High Score
  * High Score Animation
 * Refine
