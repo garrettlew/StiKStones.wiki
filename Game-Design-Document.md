@@ -69,6 +69,7 @@
 * Wind
 * Always Spawn 3 at a time
  * Pattern
+* stone hitting ground animation
 
 ### Week 4 (8/3 - 8/7/2015) - finishing the polish
 * Refine Sprites and Animations
