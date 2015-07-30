@@ -56,21 +56,21 @@
 
 ### Week 3 (7/27 - 7/31/2015)
 * Add loading screen
-* Add Ending Screen
+* Add Game Over/ Ending Screen
+ * Tells Score and High Score
 * High Score
  * High Score Animation
 * Refine
  * Sprites and Animations
   * Shimmering Ocean
   * Clouds
-* Force Formula
-* Game Over Screen
- * Tells Score and High Score
-* Wind
+  * Wind
+   * Wind blowing grass animation
+   * Wind blowing Stick Animation
+  * stone hitting ground animation
 * Always Spawn 3 at a time
  * Pattern
-* stone hitting ground animation
-* Wind blowing grass animation
+ * Not all Rocks Show up Bug
 
 ### Week 4 (8/3 - 8/7/2015) - finishing the polish
 * Refine Sprites and Animations
