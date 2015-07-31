@@ -55,6 +55,7 @@
 * Introduce New Mechanics Slowly For noobs. So make Stones start falling later
 
 ### Week 3 (7/27 - 7/31/2015)
+* Now can't perfectly balance StiK
 * Add loading screen
 * Add Game Over/ Ending Screen
  * Tells Score and High Score
