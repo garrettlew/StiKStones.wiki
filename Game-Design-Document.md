@@ -56,30 +56,33 @@
 
 ### Week 3 (7/27 - 7/31/2015)
 * Now can't perfectly balance StiK
-* Add loading screen
 * Add Game Over/ Ending Screen
- * Tells Score and High Score
+ * Tells last score
 * High Score
- * High Score Animation
 * Refine
  * Sprites and Animations
   * Shimmering Ocean
   * Clouds
-  * Wind
-   * Wind blowing grass animation
-   * Wind blowing Stick Animation
-  * stone hitting ground animation
 * Always Spawn 3 at a time
- * Pattern
- * Not all Rocks Show up Bug
 
 ### Week 4 (8/3 - 8/7/2015) - finishing the polish
 * Refine Sprites and Animations
+ * Wind blowing grass animation
+ * Wind blowing Stick Animation
+ * stone hitting ground animation
+ * High Score Animation
+ * Clouds moving
 * Different types of StiKs
 * Refine Game
- * objects that fly to knock Stick unless you tap them
- * hand may shake
+ * More Mechanics
+  * objects that fly to knock Stick unless you tap them
+  * Wind
+ * Stones
+  * Pattern
+  * Not all Stones Show up Bug
+  * Density scaling
 * Sharing Score / Game Center
+* Add loading screen
 
 ### Week 5 (8/10 - 8/14/2015) - Game Launch
 * Refine
