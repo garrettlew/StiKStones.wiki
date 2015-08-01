@@ -60,6 +60,7 @@
  * Tells last score
 * High Score
 * Refine
+ * Difficulty Scaling
  * Sprites and Animations
   * Shimmering Ocean
   * Clouds
