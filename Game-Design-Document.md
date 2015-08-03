@@ -69,17 +69,17 @@
 ### Week 4 (8/3 - 8/7/2015) - finishing the polish
 * Refine Sprites and Animations
  * Wind blowing grass animation
- * Wind blowing Stick Animation
- * stone hitting ground animation
- * High Score Animation
- * Clouds moving
-* Different types of StiKs
+ * stone hitting ground animation (blades of grass flies up)
+ * High Score Animation (or going to put high score into end game scene)
+* More Rewarding Experience
+ * Different types of StiKs
+ * Differentbackgrounds
+  * either obtain wen getting certain amount points/coins
+  * or obtain during gameplay and it changes automatically so they can say to their friends, "I got to the dojo level!" or "I made it to the desert!"
 * Refine Game
  * More Mechanics
-  * objects that fly to knock Stick unless you tap them
-  * Wind
+  * coins
  * Stones
-  * Pattern
   * Not all Stones Show up Bug
   * Density scaling
 * Sharing Score / Game Center
