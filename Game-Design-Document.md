@@ -79,9 +79,9 @@
 * Refine Game
  * More Mechanics
   * coins
- * Stones
-  * Not all Stones Show up Bug
-  * Density scaling
+  * Stones
+   * Not all Stones Show up Bug
+   * Density scaling
 * Sharing Score / Game Center
 * Add loading screen
 
