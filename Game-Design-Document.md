@@ -2,19 +2,18 @@
 **StiKs and Stones**
 
 ### Objective
->Balance a stick for as long as you can by tapping. The game should be fun for short cycles but also hard and frustrating. 
+> Don't let the StiK fall for as long as you can by tapping. The game should be fun for short cycles but also hard and frustrating. 
 
 ### Gameplay Mechanics
 
->The game uses simple physics. The game is single player. The Stick can tilt left or right until it falls off the hand holding it. The Stick should not be able to be balanced infinitely. The game contains a Stick and a hand holding it. Score will be tracked by how long the Stick is balanced before it falls. Later one may be able to share their score. Also there will be stones flying at the pencil that you will have to destroy.
-
+>The game uses simple physics. The game is single player. The StiK can tilt left or right until it falls off the hand holding it. The StiK should not be able to be balanced infinitely. The game contains a StiK, Stones and a ground. Stones will knock your StiK down if not careful. Score will be tracked by how long the Stick is balanced before it falls. One maybe able to get more points by obtaining coins or the coins could be used in an in-game score. Later one may be able to share their score. 
 **Core Loop:**
 
 	Start Game -> balance Stick -> Stick falls -> play again
 
 ### Level Design
 
->Only one Game Play Scene. There will be a simple easy color background, an open upward facing hand and a Stick balancing on tip on the hand. The scene will be vertical because everything is tall and not wide. 
+>Only one Game Play Scene. There will be a StiK balancing on tip on the hand. The scene will be vertical because everything is tall and not wide. 
 
 ## Technical
 ### Scenes
@@ -29,9 +28,10 @@
 * Scenes
  * Game Play
 * Nodes/Sprites
- * Stick
- * Animations?
-  * Blowing animation to tilt Stick
+ * StiK
+ * Stones
+ * Animations
+  * Initial Launch
   * Engraving High Score on Stick
 
 ## MVP Milestones
