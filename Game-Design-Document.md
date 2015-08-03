@@ -86,6 +86,7 @@
 * Add loading screen
 * Add Game Icon
 * Sounds (free sound.org)
+* Attributions
 
 ### Week 5 (8/10 - 8/14/2015) - Game Launch
 * Refine
