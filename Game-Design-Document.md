@@ -84,6 +84,7 @@
    * Density scaling
 * Sharing Score / Game Center
 * Add loading screen
+* Add Game Icon
 
 ### Week 5 (8/10 - 8/14/2015) - Game Launch
 * Refine
