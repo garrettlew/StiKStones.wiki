@@ -81,6 +81,7 @@
   * coins
   * Stones
    * Not all Stones Show up Bug
+   * Warnings
    * Density scaling
 * Sharing Score / Game Center
 * Add loading screen
